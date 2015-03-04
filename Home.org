@@ -25,7 +25,7 @@
 ** In-Conference Volunteers / Coordinators
 
 | Role | Primary | Backup |
-+-------------------------+
+|-------------------------|
 | Host/MC|||
 | Check-in Coordinator|||
 | Floor Coordinator|||
