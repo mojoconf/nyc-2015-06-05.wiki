@@ -7,7 +7,7 @@
 ** Conference Coordinators
 
 | Role | Primary | Backup |
-+------+---------+--------+
+|-------------------------|
 | Project Core Organizer|Richard Elberger||
 | Project Core Budget coordinator|Richard Elberger||
 | Mojoconf 2015 website programming team|Glen Hinkle, Jan Henning||
